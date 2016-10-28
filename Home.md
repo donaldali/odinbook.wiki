@@ -1,1 +1,1 @@
-Welcome to the Odinbook wiki!
+can you provide proper steps to install this script on share hosting server
